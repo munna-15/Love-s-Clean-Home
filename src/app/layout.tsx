@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: `${site.name} | ${site.hero.title}`,
   description: site.description,
-  openGraph: { title: site.name, description: site.description, url: "/", siteName: site.name, type: "website", images: [site.hero.image.src] },
+  openGraph: { title: site.name, description: site.description, url: "/", siteName: site.name, type: "website"},
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
